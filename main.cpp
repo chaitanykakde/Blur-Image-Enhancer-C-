@@ -44,8 +44,8 @@ int main(int argc, char** argv) {
 // deblur settings - RL is old method, wiener is new one
     bool useRL = false; float rlSigma = 1.2f; int rlIters = 8; float rlDamp = 0.9f;
     bool useCLAHE = false; int claheTX=0, claheTY=0; float claheClip=0.0f; // histogram equaliztion
-    bool useMSharp = true; float msharpAmount=0.8f; int msharpLevels=3; // multi scale sharpning
-    bool useWiener = true; float wienerSigma=1.2f, wienerK=0.02f, wienerStep=0.02f; int wienerIters=40; // wiener deblur params
+    bool useMSharp = true; float msharpAmount=0.4f; int msharpLevels=2; // multi scale sharpning (reduced from 0.8 and 3)
+    bool useWiener = true; float wienerSigma=1.5f, wienerK=0.03f, wienerStep=0.015f; int wienerIters=25; // wiener deblur params (gentler settings)
     
 	bool useFSharp = false; float fsharpAmount = 0.0f;
 
